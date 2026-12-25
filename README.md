@@ -1,11 +1,5 @@
 # Salute. I'm Alessandro!
 
-I'm a software developer enthusiast passionate about:
-- Flutter & Mobile Development 🐦+🪶
-- Artificial Intelligence 🐍+🦜
-- Backend & API Development ⚙️+⚡
-- Web Development with Angular & Laravel 🌐
-
 ## Technologies & Tools
 ![Dart](https://img.shields.io/badge/-Dart-0175C2?logo=dart&logoColor=white&style=flat)
 ![Flutter](https://img.shields.io/badge/-Flutter-02569B?logo=flutter&logoColor=white&style=flat)
